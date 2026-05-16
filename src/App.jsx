@@ -35,6 +35,7 @@ import Collections from './pages/Collections'
 import Timeline from './pages/Timeline'
 import Reflections from './pages/Reflections'
 import Profile from './pages/Profile'
+import CharacterDetail from './pages/CharacterDetail'
 
 function App() {
   return (
@@ -47,6 +48,7 @@ function App() {
         <Route path="/timeline" element={<Timeline />} />
         <Route path="/reflections" element={<Reflections />} />
         <Route path="/profile" element={<Profile />} />
+        <Route path="/characters/:id" element={<CharacterDetail />} />
       </Routes>
     </Layout>
   )

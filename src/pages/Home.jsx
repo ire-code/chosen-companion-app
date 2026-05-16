@@ -5,30 +5,112 @@ export default function Home() {
   const { user } = useAuth()
 
   return (
-    <div style={{ padding: 20 }}>
-      
-      <h1>Companion Experience</h1>
+    <div>
 
-      <p>
-        Una app para explorar, entender y vivir la historia más allá de la pantalla.
-      </p>
+      {/* HERO */}
 
-      {user ? (
-        <p>Bienvenido, {user.name}</p>
-      ) : (
-        <p>Explora como invitado o inicia sesión para guardar tu progreso</p>
-      )}
+      <section className="hero">
 
-      <hr />
+        <div className="hero-overlay">
 
-      <h2>Explorar</h2>
+          <p className="hero-tag">
+            The Chosen Companion Experience
+          </p>
 
-      <ul>
-        <li><Link to="/characters">Personajes</Link></li>
-        <li><Link to="/collections">Colecciones</Link></li>
-        <li><Link to="/timeline">Timeline</Link></li>
-        <li><Link to="/reflections">Reflexiones</Link></li>
-      </ul>
+          <h1 className="hero-title">
+            Explora la historia más allá de la pantalla
+          </h1>
+
+          <p className="hero-description">
+            Descubre personajes, objetos históricos, reflexiones y momentos clave
+            del universo narrativo de The Chosen desde una experiencia inmersiva.
+          </p>
+
+          <div className="hero-buttons">
+
+            <Link to="/characters">
+              <button className="primary-btn">
+                Explorar personajes
+              </button>
+            </Link>
+
+            <Link to="/collections">
+              <button className="secondary-btn">
+                Ver colecciones
+              </button>
+            </Link>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      {/* USER MESSAGE */}
+
+      <section style={{ marginTop: 50 }}>
+
+        {user ? (
+
+          <div className="message">
+            Bienvenido de nuevo, {user.name}
+          </div>
+
+        ) : (
+
+          <div className="message">
+            Explora como invitado o inicia sesión para guardar tu progreso y favoritos.
+          </div>
+
+        )}
+
+      </section>
+
+      {/* FEATURED */}
+
+      <section style={{ marginTop: 50 }}>
+
+        <h2 style={{ marginBottom: 20 }}>
+          Explorar la experiencia
+        </h2>
+
+        <div className="featured-grid">
+
+          <Link to="/characters" className="card featured-card">
+            <h3>Personajes</h3>
+
+            <p>
+              Descubre la historia y evolución de los protagonistas.
+            </p>
+          </Link>
+
+          <Link to="/collections" className="card featured-card">
+            <h3>Colecciones</h3>
+
+            <p>
+              Explora objetos históricos y piezas interactivas.
+            </p>
+          </Link>
+
+          <Link to="/timeline" className="card featured-card">
+            <h3>Timeline</h3>
+
+            <p>
+              Recorre cronológicamente los eventos clave de la serie.
+            </p>
+          </Link>
+
+          <Link to="/reflections" className="card featured-card">
+            <h3>Reflexiones</h3>
+
+            <p>
+              Guarda pensamientos y citas inspiradas en cada episodio.
+            </p>
+          </Link>
+
+        </div>
+
+      </section>
 
     </div>
   )
