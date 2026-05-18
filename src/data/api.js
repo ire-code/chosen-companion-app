@@ -4,7 +4,7 @@ export const characters = [
     name: "Pedro",
     role: "Discípulo",
     description: "Impulsivo, humano, cercano.",
-    image: 'assets/pedro.jpg'
+    image: 'https://images.unsplash.com/photo-1571224736343-7182962ae3e7?q=80&w=686&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'
 
   },
   {
@@ -12,7 +12,7 @@ export const characters = [
     name: "María Magdalena",
     role: "Seguidora",
     description: "Transformación y redención.",
-    image: 'assets/magdalena.jpg'
+    image: 'https://images.pexels.com/photos/19414281/pexels-photo-19414281.jpeg'
 
   },
   {
@@ -20,7 +20,7 @@ export const characters = [
     name: "Jesús",
     role: "Figura central",
     description: "Guía espiritual del relato.",
-    image: 'assets/jesus.jpg'
+    image: 'https://images.unsplash.com/photo-1656653731059-4c93b1cd2382?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'
 
   }
 ]
@@ -31,21 +31,21 @@ export const objects = [
     name: "Ánfora",
     type: "Objeto cotidiano",
     meaning: "Vida diaria y contexto histórico",
-    image: 'https://images.unsplash.com/photo-1576020799627-aeac74d58064?q=80&w=1200&auto=format&fit=crop'
+    image: 'https://images.pexels.com/photos/19153767/pexels-photo-19153767.jpeg'
   },
   {
     id: 2,
     name: "Monedas",
     type: "Economía",
     meaning: "Intercambio y valor social",
-    image: 'https://images.unsplash.com/photo-1610375461246-83df859d849d?q=80&w=1200&auto=format&fit=crop'
+    image: 'https://images.pexels.com/photos/29927968/pexels-photo-29927968.jpeg'
   },
   {
     id: 3,
     name: "Sandalias",
     type: "Viaje",
     meaning: "Camino, recorrido, transformación",
-    image: 'https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?q=80&w=1200&auto=format&fit=crop'
+    image: 'https://images.pexels.com/photos/23692992/pexels-photo-23692992.jpeg'
   }
 ]
 
